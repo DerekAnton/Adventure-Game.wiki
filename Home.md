@@ -15,10 +15,15 @@ I’ve considered the following 5 elements: Fire, Earth, Wind, Solar, Lunar.
 Each has their own color, and governing mechanics.
 
 Fire: Red - AoE explosion on impact. “Fireball”
-Earth: Brown - Short Close Range AoE spell, high damage “Spike”
-Wind: Green - Fast small projectiles that can fork. “Gust”
-Solar: Yellow - Beam/Channel spells “Solar Beam”
+
+Earth: Brown - Short Close Range AoE spell, high damage “Ground Spike”
+
+Wind: Green - Fast small projectiles that can fork. “Gale”
+
+Solar: Yellow - Channel spells “Solar Beam”
+
 Lunar: White - Piercing Projectiles “Crescent Moon”
+
 
 When the main character only has access to 1 element, he attacks with the single elemental attack.
 
